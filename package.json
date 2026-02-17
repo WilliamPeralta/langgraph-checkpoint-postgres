@@ -1,0 +1,52 @@
+{
+  "name": "@logicpanel/langgraph-checkpoint-postgres",
+  "version": "0.1.0",
+  "description": "Drop-in replacement for @langchain/langgraph-checkpoint-postgres with Python parity fixes (branching, task_path, inline primitives)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "langgraph",
+    "checkpoint",
+    "postgres",
+    "langchain",
+    "branching",
+    "python-parity"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WilliamPeralta/langgraph-checkpoint-postgres"
+  },
+  "bugs": {
+    "url": "https://github.com/WilliamPeralta/langgraph-checkpoint-postgres/issues"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@langchain/langgraph-checkpoint-postgres": "^1.0.0",
+    "@langchain/langgraph-checkpoint": "^1.0.0",
+    "@langchain/core": ">=0.3.0",
+    "pg": "^8.0.0"
+  },
+  "devDependencies": {
+    "@langchain/core": "^1.1.24",
+    "@langchain/langgraph-checkpoint-postgres": "^1.0.0",
+    "@langchain/langgraph-checkpoint": "^1.0.0",
+    "@types/pg": "^8.16.0",
+    "pg": "^8.12.0",
+    "typescript": "^5"
+  }
+}
